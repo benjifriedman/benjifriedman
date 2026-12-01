@@ -1,17 +1,9 @@
-
-<a href="https://www.flickr.com/photos/benjifriedman/54902317227/"><img width="850" src="https://live.staticflickr.com/65535/54902317227_a7708e69f6_k.jpg" alt="The Turkeys of Northwest Berkeley"></a>
-
-
+<div>
+<a href="https://benjifriedman.com/digital-abstract"><img align="left" hspace="14" width="50%" src="https://benjifriedman.com/digital-abstract/digital-abstract-068.jpg" alt="Digital Abstract"></a>
 <p>I'm an artist and web developer based in Berkeley, CA</p>
-
-
-<p>Today is Thursday, October 1, 2026</p>
-
-
-
-<p>In Berkeley sunrise today was at <b>7:04 AM</b> and sunset will be at <b>6:52 PM</b></p>
-<p>The current temperature is <b>76.0°F</b> with ☁️ few clouds as of 1:57 PM PDT</p>
-
-
+<p>Today is Monday, November 30, 2026</p>
+<p>In Berkeley sunrise today was at <b>7:05 AM</b> and sunset will be at <b>4:50 PM</b></p>
+<p>The current temperature is <b>57.8°F</b> with 🌧️ moderate rain as of 4:23 PM PST</p>
 <hr />
 <p>The best way to contact me is through <a href="https://benjifriedman.com">https://benjifriedman.com</a></p>
+</div>
