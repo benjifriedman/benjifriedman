@@ -1,9 +1,9 @@
 <div>
-<a href="https://benjifriedman.com/digital-abstract"><img align="left" hspace="14" width="50%" src="https://benjifriedman.com/digital-abstract/digital-abstract-099.jpg" alt="Digital Abstract"></a>
+<a href="https://benjifriedman.com/digital-abstract"><img align="left" hspace="14" width="50%" src="https://benjifriedman.com/digital-abstract/digital-abstract-059.jpg" alt="Digital Abstract"></a>
 <p>I'm an artist and web developer based in Berkeley, CA</p>
-<p>Today is Tuesday, December 8, 2026</p>
-<p>In Berkeley sunrise today was at <b>7:12 AM</b> and sunset will be at <b>4:49 PM</b></p>
-<p>The current temperature is <b>58.0°F</b> with ☁️ few clouds as of 4:15 PM PST</p>
+<p>It is currently the night of Tuesday, December 8, 2026</p>
+<p>In Berkeley, sunset was at <b>4:49 PM</b> and the sunrise will be at <b>7:12 AM</b></p>
+<p>The current temperature is <b>55.5°F</b> with ☁️ few clouds as of 5:06 PM PST</p>
 <hr />
 <p>The best way to contact me is through <a href="https://benjifriedman.com">https://benjifriedman.com</a></p>
 </div>
