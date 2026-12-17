@@ -1,9 +1,9 @@
 <div>
-<a href="https://benjifriedman.com/low-cfg-series"><img align="left" hspace="14" width="50%" src="https://benjifriedman.com/low-cfg-series/low-cfg-113.jpg" alt="Low CFG Series"></a>
+<a href="https://benjifriedman.com/low-cfg-series"><img align="left" hspace="14" width="50%" src="https://benjifriedman.com/low-cfg-series/low-cfg-016.jpg" alt="Low CFG Series"></a>
 <p>I'm an artist and web developer based in Berkeley, CA</p>
 <p>Today is Thursday, December 17, 2026</p>
 <p>In Berkeley sunrise today was at <b>7:18 AM</b> and sunset will be at <b>4:51 PM</b></p>
-<p>The current temperature is <b>59.8°F</b> with ☁️ few clouds as of 2:04 PM PST</p>
+<p>The current temperature is <b>60.3°F</b> with ☀️ clear sky as of 3:04 PM PST</p>
 <hr />
 <p>The best way to contact me is through <a href="https://benjifriedman.com">https://benjifriedman.com</a></p>
 </div>
